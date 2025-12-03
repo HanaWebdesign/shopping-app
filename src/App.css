@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5; /* 明るい背景 */
+  font-family: system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  color: #333;
+}
+.app-card {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 24px 32px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* タイトルをちょっとそれっぽく */
+.app-card h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  letter-spacing: 0.05em;
+  border-left: 6px solid #ff8ba7;
+  padding-left: 12px;
+}
+
+/* フォームの横並びをキレイに */
+.app-card .form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+/* input / select 共通デザイン */
+.app-card input,
+.app-card select {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+}
+
+.app-card input:focus,
+.app-card select:focus {
+  outline: none;
+  border-color: #ff8ba7;
+  box-shadow: 0 0 0 2px rgba(255, 139, 167, 0.3);
+}
+
+/* 追加ボタン */
+.app-card .primary-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #ff8ba7;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.app-card .primary-btn:hover {
+  background: #ff6b93;
+}
+
+/* 月の合計のところをちょっと強調 */
+.app-card .month-summary {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.app-card .month-summary strong {
+  font-size: 18px;
+  color: #ff6b93;
+}
+
+/* リスト部分 */
+.app-card ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.app-card .item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.app-card .delete-btn {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: none;
+  background: #ffd1dc;
+  color: #333;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.app-card .delete-btn:hover {
+  background: #ffb3c6;
+}
